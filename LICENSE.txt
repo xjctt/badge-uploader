@@ -1,0 +1,6 @@
+Badge Uploader
+Copyright (c) 2026 Heidel Highlights. All rights reserved.
+
+You may download, run and use Badge Uploader for free, and read and build its code. You may
+not re-upload it, publish changed copies of it, or use its code in another program without
+permission.
